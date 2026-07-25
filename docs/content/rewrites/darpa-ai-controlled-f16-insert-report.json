@@ -1,0 +1,31 @@
+{
+  "status": "execute_completed",
+  "slug": "darpa-ai-controlled-f16",
+  "title": "AI 自主开着 F-16 上天了：DARPA 与美空军完成 VENOM 试飞，飞行员在座、可一键切回人控",
+  "category": "ai-basics",
+  "cover": true,
+  "structure": {
+    "sections": 4,
+    "tags": [
+      "事件",
+      "设定",
+      "进程",
+      "冷静"
+    ],
+    "titles": [
+      "AI 自己开着一架真的 F-16 上天了",
+      "飞行员在座、一个开关随时切回人控",
+      "从 VISTA 到 VENOM，再到「多机协同」",
+      "它是什么，又不是什么"
+    ],
+    "tldr_items": 5,
+    "has_source_note": true,
+    "why_count": 1,
+    "keypoint_count": 3,
+    "first_section_weights": [
+      "lead",
+      "big"
+    ]
+  },
+  "secret_values_printed": false
+}

@@ -1,0 +1,31 @@
+{
+  "status": "execute_completed",
+  "slug": "thenumbers-open-data-fragility",
+  "title": "一个数据站被爬虫和攻击逼到关停：AI 时代，你依赖的开放数据比想象中脆弱",
+  "category": "ai-basics",
+  "cover": true,
+  "structure": {
+    "sections": 4,
+    "tags": [
+      "事件",
+      "死因",
+      "动机",
+      "警示"
+    ],
+    "titles": [
+      "一个被信赖了近 30 年的数据站，一夜之间消失了",
+      "不是没人用，是「九成访客是机器人」",
+      "为什么有人要盯上一个票房数据站",
+      "脆弱的，远不止 The Numbers 一个"
+    ],
+    "tldr_items": 5,
+    "has_source_note": true,
+    "why_count": 1,
+    "keypoint_count": 3,
+    "first_section_weights": [
+      "lead",
+      "big"
+    ]
+  },
+  "secret_values_printed": false
+}

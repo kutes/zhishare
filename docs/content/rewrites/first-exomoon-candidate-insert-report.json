@@ -1,0 +1,31 @@
+{
+  "status": "execute_completed",
+  "slug": "first-exomoon-candidate",
+  "title": "天文学家可能发现了第一个「系外卫星」候选：它绕的不是行星，而是一颗褐矮星",
+  "category": "ai-basics",
+  "cover": true,
+  "structure": {
+    "sections": 4,
+    "tags": [
+      "发现",
+      "系统",
+      "方法与意义",
+      "冷静"
+    ],
+    "titles": [
+      "一个绕着「失败恒星」转的「月亮」",
+      "一个「套娃」式的三层奇怪结构",
+      "用最经典的老办法，找到从没确认过的东西",
+      "是「候选」，不是「确认」"
+    ],
+    "tldr_items": 5,
+    "has_source_note": true,
+    "why_count": 1,
+    "keypoint_count": 3,
+    "first_section_weights": [
+      "lead",
+      "big"
+    ]
+  },
+  "secret_values_printed": false
+}
