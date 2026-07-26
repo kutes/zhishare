@@ -1,0 +1,31 @@
+{
+  "status": "execute_completed",
+  "slug": "claude-opus-5-release",
+  "title": "Anthropic 发布 Claude Opus 5：用一半的价格逼近最强 Fable 5，但它并没有比上一代便宜",
+  "category": "ai-basics",
+  "cover": true,
+  "structure": {
+    "sections": 4,
+    "tags": [
+      "事件",
+      "定价",
+      "能力",
+      "安全"
+    ],
+    "titles": [
+      "Anthropic 发新旗舰 Opus 5：主打「用一半的钱，逼近最强」",
+      "「半价」到底半在哪：和谁比",
+      "主动性，是它反复强调的特质",
+      "会「找漏洞」，但被刻意不教「用漏洞」"
+    ],
+    "tldr_items": 5,
+    "has_source_note": true,
+    "why_count": 1,
+    "keypoint_count": 3,
+    "first_section_weights": [
+      "lead",
+      "big"
+    ]
+  },
+  "secret_values_printed": false
+}

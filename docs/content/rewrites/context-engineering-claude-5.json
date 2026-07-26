@@ -1,0 +1,6 @@
+{
+  "title": "模型越强，喂它的「规矩」反而越少：Anthropic 的上下文工程新指南，把 Claude Code 系统提示删掉八成",
+  "summary": "随 Claude Opus 5 发布，Anthropic 出了一篇上下文工程指南（作者 Thariq Shihipar），反直觉的核心是：模型越强，越该少写死规则。证据是他们给高级模型删掉了 Claude Code 80% 以上的系统提示，性能却没降。上下文工程比提示词工程范围更大——指你长期喂给模型的整套背景（系统提示/Skills/CLAUDE.md/记忆）。指南给了 6 条转变：规则→判断、例子→接口设计、一次全给→按需加载、去重复、手动记忆→自动记忆、简化文档→丰富材料。冷静提醒：面向开发者，且社区反馈「自动记忆」会乱联想、推理不透明，宜在可观察可回退的前提下逐步放开。",
+  "slug": "context-engineering-claude-5",
+  "category_slug": "ai-basics"
+}

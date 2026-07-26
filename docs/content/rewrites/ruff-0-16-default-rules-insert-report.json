@@ -1,0 +1,29 @@
+{
+  "status": "execute_completed",
+  "slug": "ruff-0-16-default-rules",
+  "title": "Ruff 把默认检查规则从 59 条加到 413 条：升级后代码「突然报一堆错」怎么办",
+  "category": "ai-basics",
+  "cover": true,
+  "structure": {
+    "sections": 3,
+    "tags": [
+      "事件",
+      "细节",
+      "其它"
+    ],
+    "titles": [
+      "Ruff 把默认检查规则从 59 条，一口气加到 413 条",
+      "为什么这么激进，以及怎么平滑过渡",
+      "顺带还更新了这些"
+    ],
+    "tldr_items": 5,
+    "has_source_note": true,
+    "why_count": 1,
+    "keypoint_count": 2,
+    "first_section_weights": [
+      "lead",
+      "big"
+    ]
+  },
+  "secret_values_printed": false
+}

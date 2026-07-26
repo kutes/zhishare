@@ -1,0 +1,6 @@
+{
+  "title": "Anthropic 发布 Claude Opus 5：用一半的价格逼近最强 Fable 5，但它并没有比上一代便宜",
+  "summary": "Anthropic 于 2026-07-24 发布旗舰 Claude Opus 5，官方定位「以一半价格逼近 Fable 5 的前沿智能」。关键澄清：这里的「半价」是相对最强的 Fable 5，Opus 5 自身定价与上一代 Opus 4.8 相同（每百万输入 5 美元/输出 25 美元）。硬对比：CursorBench 3.2 上与 Fable 5 分差 0.5% 以内、成本仅一半，且全面超过 Opus 4.8。主打「主动」——曾在不给看图时自写视觉流程从像素重建机器零件。安全上擅长找漏洞但刻意不训练武器化、比 Fable 5 少触发约 85% 拦截，并自评为「最难被提示注入」的模型。",
+  "slug": "claude-opus-5-release",
+  "category_slug": "ai-basics"
+}

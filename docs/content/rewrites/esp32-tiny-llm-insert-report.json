@@ -1,0 +1,29 @@
+{
+  "status": "execute_completed",
+  "slug": "esp32-tiny-llm",
+  "title": "8 美元的单片机跑起了 2890 万参数的语言模型：把「大表」留在闪存里，边界下探 100 倍",
+  "category": "ai-basics",
+  "cover": true,
+  "structure": {
+    "sections": 3,
+    "tags": [
+      "事件",
+      "原理",
+      "冷静"
+    ],
+    "titles": [
+      "8 美元的单片机，跑起了一个 2890 万参数的语言模型",
+      "为什么塞得进去：把大表留在「慢内存」里",
+      "它证明了什么，别期待什么"
+    ],
+    "tldr_items": 5,
+    "has_source_note": true,
+    "why_count": 1,
+    "keypoint_count": 2,
+    "first_section_weights": [
+      "lead",
+      "big"
+    ]
+  },
+  "secret_values_printed": false
+}

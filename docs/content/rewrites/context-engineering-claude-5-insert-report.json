@@ -1,0 +1,31 @@
+{
+  "status": "execute_completed",
+  "slug": "context-engineering-claude-5",
+  "title": "模型越强，喂它的「规矩」反而越少：Anthropic 的上下文工程新指南，把 Claude Code 系统提示删掉八成",
+  "category": "ai-basics",
+  "cover": true,
+  "structure": {
+    "sections": 4,
+    "tags": [
+      "事件",
+      "概念",
+      "方法",
+      "冷静"
+    ],
+    "titles": [
+      "模型越强，喂它的「规矩」反而要越少",
+      "「上下文工程」和「提示词工程」差在哪",
+      "6 条「新规矩」，一句话各是什么",
+      "好用的前提，是你得懂它在干什么"
+    ],
+    "tldr_items": 5,
+    "has_source_note": true,
+    "why_count": 1,
+    "keypoint_count": 3,
+    "first_section_weights": [
+      "lead",
+      "big"
+    ]
+  },
+  "secret_values_printed": false
+}
