@@ -1,0 +1,46 @@
+{
+  "status": "execute_completed",
+  "batch": "batch-horizon-14",
+  "plan": [
+    {
+      "slug": "privacy-filter",
+      "title": "Privacy Filter 在线隐私过滤器",
+      "status": "ready",
+      "problems": [],
+      "categoryId": "8d38cc91-c4c6-4a5c-8cdb-e3114db282dc",
+      "coverPath": "C:\\Users\\Administrator\\Documents\\zhishare\\artifacts\\tool-cover-shots\\privacy-filter-final.jpg"
+    },
+    {
+      "slug": "moepeek",
+      "title": "MoePeek",
+      "status": "ready",
+      "problems": [],
+      "categoryId": "b4b7ee68-2263-4296-be59-b00b046905a7",
+      "coverPath": "C:\\Users\\Administrator\\Documents\\zhishare\\artifacts\\tool-cover-shots\\moepeek-final.jpg"
+    },
+    {
+      "slug": "alist",
+      "title": "AList",
+      "status": "ready",
+      "problems": [],
+      "categoryId": "7d404bc0-ea1f-41b1-9675-7c51f98c26c5",
+      "coverPath": "C:\\Users\\Administrator\\Documents\\zhishare\\artifacts\\tool-cover-shots\\alist-final.jpg"
+    },
+    {
+      "slug": "eigent",
+      "title": "Eigent",
+      "status": "ready",
+      "problems": [],
+      "categoryId": "8d38cc91-c4c6-4a5c-8cdb-e3114db282dc",
+      "coverPath": "C:\\Users\\Administrator\\Documents\\zhishare\\artifacts\\tool-cover-shots\\eigent-final.jpg"
+    }
+  ],
+  "inserted": [
+    "privacy-filter",
+    "moepeek",
+    "alist",
+    "eigent"
+  ],
+  "failed": [],
+  "secret_values_printed": false
+}
