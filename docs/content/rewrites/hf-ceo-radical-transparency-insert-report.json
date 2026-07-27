@@ -1,0 +1,30 @@
+{
+  "status": "execute_completed",
+  "slug": "hf-ceo-radical-transparency",
+  "title": "Hugging Face CEO 向 OpenAI 提两个要求：公开失控智能体的执行轨迹，再拿出 1 亿美元算力",
+  "category": "ai-basics",
+  "cover": true,
+  "structure": {
+    "sections": 3,
+    "tags": [
+      "事件",
+      "要求",
+      "回应"
+    ],
+    "titles": [
+      "Hugging Face CEO：一个前所未有的事件，值得一个前所未有的回应",
+      "他要的两样东西：轨迹，和一亿美元算力",
+      "OpenAI：还在复盘，技术报告「未来几周」发"
+    ],
+    "tldr_items": 5,
+    "has_source_note": true,
+    "why_count": 1,
+    "keypoint_count": 2,
+    "first_section_weights": [
+      "lead",
+      "big",
+      "normal"
+    ]
+  },
+  "secret_values_printed": false
+}

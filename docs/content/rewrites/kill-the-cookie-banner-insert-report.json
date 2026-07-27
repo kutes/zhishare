@@ -1,0 +1,30 @@
+{
+  "status": "execute_completed",
+  "slug": "kill-the-cookie-banner",
+  "title": "欧盟想彻底干掉 Cookie 弹窗：在浏览器里设一次，网站必须照办",
+  "category": "software-risks",
+  "cover": true,
+  "structure": {
+    "sections": 3,
+    "tags": [
+      "提案",
+      "论点",
+      "前车之鉴"
+    ],
+    "titles": [
+      "一次设定，不再弹窗：欧盟想让浏览器替你说「不」",
+      "倡议方说：弹窗本来就不该存在",
+      "同样的思路，24 年前失败过一次"
+    ],
+    "tldr_items": 5,
+    "has_source_note": true,
+    "why_count": 1,
+    "keypoint_count": 2,
+    "first_section_weights": [
+      "lead",
+      "big",
+      "normal"
+    ]
+  },
+  "secret_values_printed": false
+}

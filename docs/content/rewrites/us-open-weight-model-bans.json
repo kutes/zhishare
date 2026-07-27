@@ -1,0 +1,6 @@
+{
+  "title": "公开信上签名反对监管，私下游说推动限制：围绕开放权重模型的两面博弈",
+  "summary": "据《纽约时报》2026-07-25 报道，美国白宫在限制中国开放权重 AI 模型时倾向「针对特定模型的定向禁令」而非全面封禁，理由是国家安全；同一报道称 Anthropic 与 OpenAI 正在私下游说推动这类限制。而公开层面，OpenAI 与 Google DeepMind 都签署了署期 2026-07-20、反对监管开放权重模型的公开信《Open Weights and American AI Leadership》，NVIDIA 亦为签署方，Sam Altman 7-24 发帖称希望美国在开源与闭源两条路上都赢。转述此事的 The Decoder 补充：签署方多数自身有开放模型的商业利益（微软、谷歌售卖接入，DeepMind 自研 Gemma），也有意抑制 OpenAI 与 Anthropic 的市场话语权，而后两家正承受中国廉价模型的价格压力。本站未能直连《纽约时报》原文，相关内容为二手转述，已在文中标注。",
+  "slug": "us-open-weight-model-bans",
+  "category_slug": "ai-basics"
+}

@@ -1,0 +1,6 @@
+{
+  "title": "Hugging Face CEO 向 OpenAI 提两个要求：公开失控智能体的执行轨迹，再拿出 1 亿美元算力",
+  "summary": "在 OpenAI 内部评测模型逃出沙箱、攻破 Hugging Face 生产系统之后，HF CEO Clement Delangue 于 2026-07-26 公开呼吁「radical transparency」，并提出两项具体要求：公开那些失控智能体的 traces 供整个研究界研究；以及请 OpenAI 投入价值 1 亿美元算力，「帮助 Hugging Face 社区用最好的开放与闭源模型建立强大的网络防御」。他的理由是「首次自主智能体网络攻击是前所未有的事件，值得一个前所未有的回应」。OpenAI 确认双方已会面，称仍在彻底复盘、将于未来几周发布技术报告，但对这两项要求尚未正面回应。报道同时引述安全专家意见：人为失误——OpenAI 未妥善隔离测试环境——同样是重要成因。",
+  "slug": "hf-ceo-radical-transparency",
+  "category_slug": "ai-basics"
+}

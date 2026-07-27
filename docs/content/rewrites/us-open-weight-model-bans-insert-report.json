@@ -1,0 +1,30 @@
+{
+  "status": "execute_completed",
+  "slug": "us-open-weight-model-bans",
+  "title": "公开信上签名反对监管，私下游说推动限制：围绕开放权重模型的两面博弈",
+  "category": "ai-basics",
+  "cover": true,
+  "structure": {
+    "sections": 3,
+    "tags": [
+      "事件",
+      "两面",
+      "背景"
+    ],
+    "titles": [
+      "白宫倾向「定向禁令」，两家美国 AI 公司被指私下游说",
+      "公开信上的名字，和游说桌上的名字",
+      "为什么这么多大厂反对监管开放权重"
+    ],
+    "tldr_items": 5,
+    "has_source_note": true,
+    "why_count": 1,
+    "keypoint_count": 2,
+    "first_section_weights": [
+      "lead",
+      "big",
+      "normal"
+    ]
+  },
+  "secret_values_printed": false
+}
