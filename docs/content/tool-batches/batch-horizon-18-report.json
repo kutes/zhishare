@@ -1,47 +1,46 @@
 {
-  "status": "dry_run_completed",
+  "status": "execute_completed",
   "batch": "batch-horizon-18",
   "plan": [
     {
       "slug": "onlyoffice-personal",
       "title": "ONLYOFFICE Personal",
-      "status": "blocked",
-      "problems": [
-        "slug_already_exists"
-      ],
+      "status": "ready",
+      "problems": [],
       "categoryId": "fbfca01f-aa99-4762-97d9-e8c97d93b9aa",
       "coverPath": "C:\\Users\\Administrator\\Documents\\zhishare\\artifacts\\tool-cover-shots\\onlyoffice-personal-final.jpg"
     },
     {
       "slug": "videolingo",
       "title": "VideoLingo",
-      "status": "blocked",
-      "problems": [
-        "slug_already_exists"
-      ],
+      "status": "ready",
+      "problems": [],
       "categoryId": "8a954cde-d330-42af-8a26-a1e47bfa948d",
       "coverPath": "C:\\Users\\Administrator\\Documents\\zhishare\\artifacts\\tool-cover-shots\\videolingo-final.jpg"
     },
     {
       "slug": "audionotes",
       "title": "AudioNotes",
-      "status": "blocked",
-      "problems": [
-        "slug_already_exists"
-      ],
+      "status": "ready",
+      "problems": [],
       "categoryId": "6aef1b36-b030-4e53-b9b3-cb011daf3a88",
       "coverPath": "C:\\Users\\Administrator\\Documents\\zhishare\\artifacts\\tool-cover-shots\\audionotes-final.jpg"
     },
     {
       "slug": "hacker-trends",
       "title": "Hacker Trends",
-      "status": "blocked",
-      "problems": [
-        "slug_already_exists"
-      ],
+      "status": "ready",
+      "problems": [],
       "categoryId": "fbfca01f-aa99-4762-97d9-e8c97d93b9aa",
       "coverPath": "C:\\Users\\Administrator\\Documents\\zhishare\\artifacts\\tool-cover-shots\\hacker-trends-final.jpg"
     }
   ],
-  "secret_values_printed": false
+  "secret_values_printed": false,
+  "inserted": [
+    "onlyoffice-personal",
+    "videolingo",
+    "audionotes",
+    "hacker-trends"
+  ],
+  "failed": []
 }
