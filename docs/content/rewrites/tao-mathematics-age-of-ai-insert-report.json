@@ -1,0 +1,35 @@
+{
+  "status": "execute_completed",
+  "slug": "tao-mathematics-age-of-ai",
+  "title": "陶哲轩 ICM 2026 演讲：他没争论 AI 能不能做数学，而是先假设它能——然后问了个更难的问题",
+  "category": "ai-basics",
+  "cover": true,
+  "structure": {
+    "sections": 5,
+    "tags": [
+      "演讲",
+      "前提",
+      "推演",
+      "后果",
+      "建议"
+    ],
+    "titles": [
+      "陶哲轩在 ICM 2026：一场刻意不谈「AI 到底行不行」的演讲",
+      "他请你先假设 AI 真的做得到，然后问一个更难的问题",
+      "从「解出题」到「写进教科书」：他把目标改了五遍",
+      "从证明稀缺，到证明过剩",
+      "他给同行的三条，以及他自己的那句披露"
+    ],
+    "tldr_items": 5,
+    "has_source_note": true,
+    "why_count": 1,
+    "keypoint_count": 3,
+    "first_section_weights": [
+      "lead",
+      "big",
+      "normal",
+      "normal"
+    ]
+  },
+  "secret_values_printed": false
+}
