@@ -1,0 +1,46 @@
+{
+  "status": "execute_completed",
+  "batch": "batch-horizon-15",
+  "plan": [
+    {
+      "slug": "decker",
+      "title": "Decker",
+      "status": "ready",
+      "problems": [],
+      "categoryId": "01fa2c8a-6f19-4d10-b3f8-0195aff57737",
+      "coverPath": "C:\\Users\\Administrator\\Documents\\zhishare\\artifacts\\tool-cover-shots\\decker-final.jpg"
+    },
+    {
+      "slug": "pi-agent",
+      "title": "Pi 编程智能体",
+      "status": "ready",
+      "problems": [],
+      "categoryId": "7d404bc0-ea1f-41b1-9675-7c51f98c26c5",
+      "coverPath": "C:\\Users\\Administrator\\Documents\\zhishare\\artifacts\\tool-cover-shots\\pi-agent-final.jpg"
+    },
+    {
+      "slug": "pgsimcity",
+      "title": "PGSimCity",
+      "status": "ready",
+      "problems": [],
+      "categoryId": "7d404bc0-ea1f-41b1-9675-7c51f98c26c5",
+      "coverPath": "C:\\Users\\Administrator\\Documents\\zhishare\\artifacts\\tool-cover-shots\\pgsimcity-final.jpg"
+    },
+    {
+      "slug": "cassette-simulation",
+      "title": "Cassette Simulation 磁带音质模拟",
+      "status": "ready",
+      "problems": [],
+      "categoryId": "8a954cde-d330-42af-8a26-a1e47bfa948d",
+      "coverPath": "C:\\Users\\Administrator\\Documents\\zhishare\\artifacts\\tool-cover-shots\\cassette-simulation-final.jpg"
+    }
+  ],
+  "inserted": [
+    "decker",
+    "pi-agent",
+    "pgsimcity",
+    "cassette-simulation"
+  ],
+  "failed": [],
+  "secret_values_printed": false
+}
