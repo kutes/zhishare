@@ -1,0 +1,46 @@
+{
+  "status": "execute_completed",
+  "batch": "batch-horizon-19",
+  "plan": [
+    {
+      "slug": "tablepro",
+      "title": "TablePro",
+      "status": "ready",
+      "problems": [],
+      "categoryId": "7d404bc0-ea1f-41b1-9675-7c51f98c26c5",
+      "coverPath": "C:\\Users\\Administrator\\Documents\\zhishare\\artifacts\\tool-cover-shots\\tablepro-final.jpg"
+    },
+    {
+      "slug": "cups-web",
+      "title": "CUPS Web 网页打印管理",
+      "status": "ready",
+      "problems": [],
+      "categoryId": "7d404bc0-ea1f-41b1-9675-7c51f98c26c5",
+      "coverPath": "C:\\Users\\Administrator\\Documents\\zhishare\\artifacts\\tool-cover-shots\\cups-web-final.jpg"
+    },
+    {
+      "slug": "airtranslate",
+      "title": "AirTranslate",
+      "status": "ready",
+      "problems": [],
+      "categoryId": "8a954cde-d330-42af-8a26-a1e47bfa948d",
+      "coverPath": "C:\\Users\\Administrator\\Documents\\zhishare\\artifacts\\tool-cover-shots\\airtranslate-final.jpg"
+    },
+    {
+      "slug": "tools-video",
+      "title": "tools.video 在线视频工具箱",
+      "status": "ready",
+      "problems": [],
+      "categoryId": "fbfca01f-aa99-4762-97d9-e8c97d93b9aa",
+      "coverPath": "C:\\Users\\Administrator\\Documents\\zhishare\\artifacts\\tool-cover-shots\\tools-video-final.jpg"
+    }
+  ],
+  "inserted": [
+    "tablepro",
+    "cups-web",
+    "airtranslate",
+    "tools-video"
+  ],
+  "failed": [],
+  "secret_values_printed": false
+}
