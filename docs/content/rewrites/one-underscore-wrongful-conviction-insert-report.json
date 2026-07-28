@@ -1,0 +1,35 @@
+{
+  "status": "execute_completed",
+  "slug": "one-underscore-wrongful-conviction",
+  "title": "一个下划线之差，无辜的人坐了 18 个月牢：数字证据链不会替你检查前提",
+  "category": "software-risks",
+  "cover": true,
+  "structure": {
+    "sections": 5,
+    "tags": [
+      "案情",
+      "链条",
+      "盲区",
+      "翻案",
+      "启示"
+    ],
+    "titles": [
+      "一个字符，把调查引向了另一个国家的另一个人",
+      "每一步都「验证」了上一步，但没有一步回头看前提",
+      "两个下划线和一个下划线，肉眼几乎分不出来",
+      "出狱之后，他自己继续把这件事挖了下去",
+      "精确匹配的场合，别信眼睛"
+    ],
+    "tldr_items": 5,
+    "has_source_note": true,
+    "why_count": 1,
+    "keypoint_count": 3,
+    "first_section_weights": [
+      "lead",
+      "big",
+      "normal",
+      "normal"
+    ]
+  },
+  "secret_values_printed": false
+}
