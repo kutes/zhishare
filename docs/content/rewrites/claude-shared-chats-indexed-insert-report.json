@@ -1,0 +1,35 @@
+{
+  "status": "execute_completed",
+  "slug": "claude-shared-chats-indexed",
+  "title": "分享出去的 Claude 对话被 Google 搜到了：病历、内部文件、孩子的电话都在里面",
+  "category": "software-risks",
+  "cover": true,
+  "structure": {
+    "sections": 5,
+    "tags": [
+      "事件",
+      "分歧",
+      "对照",
+      "文档",
+      "自查"
+    ],
+    "titles": [
+      "有人用 Google 搜到了别人的 Claude 对话",
+      "官方说法：这不是泄露，是分享",
+      "和 ChatGPT 去年那次，问题不在同一处",
+      "官方帮助页面到底写了什么",
+      "五分钟能做完的四件事"
+    ],
+    "tldr_items": 5,
+    "has_source_note": true,
+    "why_count": 1,
+    "keypoint_count": 3,
+    "first_section_weights": [
+      "lead",
+      "big",
+      "normal",
+      "normal"
+    ]
+  },
+  "secret_values_printed": false
+}

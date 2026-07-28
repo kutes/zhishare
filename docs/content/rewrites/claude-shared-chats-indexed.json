@@ -1,0 +1,6 @@
+{
+  "title": "分享出去的 Claude 对话被 Google 搜到了：病历、内部文件、孩子的电话都在里面",
+  "summary": "2026 年 7 月 27 日 TechCrunch 报道，用户分享的 Claude 对话与 Artifacts 出现在 Google 搜索结果中，被搜到的内容包括带患者姓名的病历与临床试验结果、标注仅供内部使用的企业文件、儿童姓名与电话、员工评价和代码笔记；Gizmodo 另举出加密货币钱包密钥、家庭住址与医疗账单。Anthropic 否认是漏洞，称链接不可猜测、公司不向搜索引擎提供目录或站点地图，链接进入搜索是因为被贴到了论坛或社交媒体。这与 2025 年 ChatGPT 那次不同——当时有一个显式的「让对话可被发现」勾选框，OpenAI 后来把功能整体下线，而 Claude 并没有这个开关。官方帮助文档写明对话默认私有、分享后生成的快照包含此前全部消息与 Artifacts、附件与 MCP 数据不在其中、Team 与 Enterprise 仅能在组织内分享。文末给出自查路径：设置 → 隐私 → 已分享的对话，并提醒撤回链接不等于撤回搜索结果。",
+  "slug": "claude-shared-chats-indexed",
+  "category_slug": "software-risks"
+}
