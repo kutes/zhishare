@@ -1,0 +1,35 @@
+{
+  "status": "execute_completed",
+  "slug": "metr-expenditure-horizon",
+  "title": "「AI 比雇人便宜」便宜到多少钱为止？METR 给出了一个能测的答案",
+  "category": "ai-basics",
+  "cover": true,
+  "structure": {
+    "sections": 5,
+    "tags": [
+      "指标",
+      "基准",
+      "结果",
+      "水分",
+      "结论"
+    ],
+    "titles": [
+      "「AI 比人便宜」这句话，缺一个前提",
+      "实验场是 NanoGPT 竞速，人类成本按每 1% 约 2500 美元计",
+      "六个模型：两个为 0，最高 3333 美元",
+      "报告自己点出的几处水分",
+      "数字要读对：不是 100 美元，是 0 到 3000 美元"
+    ],
+    "tldr_items": 5,
+    "has_source_note": true,
+    "why_count": 1,
+    "keypoint_count": 4,
+    "first_section_weights": [
+      "lead",
+      "big",
+      "normal",
+      "normal"
+    ]
+  },
+  "secret_values_printed": false
+}
