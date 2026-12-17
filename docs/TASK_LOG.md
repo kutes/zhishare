@@ -4629,3 +4629,11 @@ Result: completed
 - 整卡可点(工具+文章):根因是 .articles-card > * / .zh-tool-card 把"阅读全文/箭头"链接设成 position:relative,导致 stretched-link 的 ::after{inset:0} 只覆盖链接本身、而非整卡——用户只能点那一小块。修法=把整张卡直接做成 <Link>,内部箭头/阅读链接降级为装饰 span,最稳、无伪元素依赖。
 - 死 CSS 清理:.zh-tool-link 及其 ::after 全站已无引用(tsx 零匹配)→ 从共享分组摘除;文章卡 banner/cover-fallback/meta/link 规则删除。zh-tool-link-secondary/zh-tools-button 仍在用,保留。给 .zh-tool-card/.articles-card 加 text-decoration:none。
 - 验证:tsc 全绿、括号平衡、无真死类;Playwright 点击卡片主体确认跳转(文章→/articles/xxx、工具→/tools/xxx);首页截图确认新卡样式。仍未推送线上。
+
+## 2026-12-17 文章《DeepSeek V4.1-Flash-1214 更新：价格没涨，模型开始自己操作电脑了》(ai-basics)
+
+Result: completed
+
+- 云端运营 agent 首篇测试发布。信源全部回原始出处核实：DeepSeek 官方 API 文档更新日志（2026-12-14）、官方发布页、官方模型与价格页、Hugging Face deepseek-ai 官方模型卡；跑分标厂商自评，口径披露三处齐全。
+- 媒体：官方发布页基准表图作封面、性能—耗时图入正文，均标来源；官方演示视频只在 X/公众号发布，B站/YouTube 无官方账号版本，未嵌第三方搬运，正文已如实说明。
+- 结构门/风格门 dry-run 通过（5 节、速览 5 条、WHY 1、KEY 3、lead+big、标题无「我」）；入库后回读验证，线上详情页与列表页封面实测。
